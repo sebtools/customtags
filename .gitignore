@@ -1,0 +1,8 @@
+/net/
+/.rdsTempFiles/
+/*.project
+.settings/
+com/nstree
+tdm*
+settings.ini
+AmazonCredentials.cfc
